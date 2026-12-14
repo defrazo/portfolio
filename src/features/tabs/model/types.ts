@@ -3,7 +3,7 @@ import type { LucideIcon } from 'lucide-react';
 
 import type { Technology } from '@/entities/tecnology';
 
-export type ExperienceType = 'fullstack' | 'frontend' | 'other';
+export type ExperienceType = '1c' | 'fullstack' | 'frontend' | 'other';
 
 export type WorkHistoryItem = {
 	id: string;

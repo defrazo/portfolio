@@ -3,12 +3,14 @@ import { cn } from '@/shared/lib/utils';
 import type { ExperienceType, WorkHistoryItem } from '../../../model';
 
 const TYPE_CLASSES: Record<ExperienceType, string> = {
+	'1c': 'text-[#F59E0B] bg-[#F59E0B]/10',
 	frontend: 'text-[#8B5CF6] bg-[#8B5CF6]/10',
 	fullstack: 'text-[#10B981] bg-[#10B981]/10',
 	other: 'text-[#99a1af] bg-[#99a1af]/10',
 };
 
 const TYPE_LABELS: Record<ExperienceType, string> = {
+	'1c': '1С',
 	frontend: 'Frontend',
 	fullstack: 'Fullstack',
 	other: 'Другой опыт',

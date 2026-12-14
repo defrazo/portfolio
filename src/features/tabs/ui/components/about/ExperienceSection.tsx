@@ -9,6 +9,7 @@ import { ExperienceCard } from '.';
 
 const EXPERIENCE_FILTERS = [
 	{ value: 'all', label: 'Всё' },
+	{ value: '1c', label: '1С' },
 	{ value: 'fullstack', label: 'Fullstack' },
 	{ value: 'frontend', label: 'Frontend' },
 	{ value: 'other', label: 'Другой опыт' },

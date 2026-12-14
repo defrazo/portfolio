@@ -1,10 +1,24 @@
-import { Database, MonitorSmartphone, Server } from 'lucide-react';
+import { Boxes, Database, MonitorSmartphone, Server } from 'lucide-react';
 
 import { getTechs } from '@/entities/tecnology';
 
 import type { TechGroup } from '.';
 
 export const TECH_GROUPS: TechGroup[] = [
+	{
+		id: '1c',
+		title: '1С',
+		skills: getTechs([
+			'1С:Предприятие 8.3',
+			'Встроенный язык 1С',
+			'Конфигурирование 1С',
+			'Управляемые формы',
+			'Язык запросов 1С',
+			'СКД',
+		]),
+		icon: Boxes,
+		color: '#F59E0B',
+	},
 	{
 		id: 'frontend',
 		title: 'Frontend',
@@ -29,6 +43,10 @@ export const TECH_GROUPS: TechGroup[] = [
 ];
 
 export const KEY_AREAS = [
+	'1С:Предприятие 8.3',
+	'Встроенный язык 1С',
+	'Язык запросов 1С',
+	'СКД',
 	'React',
 	'TypeScript',
 	'FSD',
@@ -38,14 +56,14 @@ export const KEY_AREAS = [
 	'PHP',
 	'PostgreSQL',
 	'REST API',
-	'Docker',
+	'Git',
 ];
 
 export const SKILL_LEVELS = {
 	advanced: {
 		label: 'Продвинутый',
 		color: '#3B82F6',
-		description: 'Использую ежедневно и свободно ориентируюсь в её экосистеме',
+		description: 'Решаю сложные задачи, глубоко понимаю технологию и её ограничения',
 	},
 	high: {
 		label: 'Высокий',
