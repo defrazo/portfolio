@@ -3,6 +3,13 @@ import * as I from '@/shared/assets/icons';
 import type { Technology } from '.';
 
 export const TECHNOLOGIES: Technology[] = [
+	{ label: '1С:Предприятие 8.3', icon: I.Icon1C, description: 'Прикладная платформа', skill: 1 },
+	{ label: 'Встроенный язык 1С', icon: I.IconCoding, description: 'Прикладная бизнес-логика', skill: 1 },
+	{ label: 'Конфигурирование 1С', icon: I.IconConfig, description: 'Метаданные и регистры', skill: 1 },
+	{ label: 'Управляемые формы', icon: I.IconForms, description: 'Интерфейсы и события', skill: 1 },
+	{ label: 'Язык запросов 1С', icon: I.IconQuery, description: 'Получение и обработка данных', skill: 1 },
+	{ label: 'СКД', icon: I.IconSKD, description: 'Аналитическая отчётность', skill: 1 },
+
 	{ label: 'React', icon: I.IconReact, description: 'Компонентный UI', skill: 4 },
 	{ label: 'TypeScript', icon: I.IconTS, description: 'Строгая типизация', skill: 3 },
 	{ label: 'JavaScript', icon: I.IconJS, description: 'Интерактивность', skill: 3 },

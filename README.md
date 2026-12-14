@@ -3,15 +3,15 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-06B6D4)](#технологический-стек)
 [![MobX](https://img.shields.io/badge/MobX-6.x-FF9955)](#технологический-стек)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF)](#технологический-стек)
-[![Version](https://img.shields.io/badge/version-1.5.1-0084d1)](#)
+[![Version](https://img.shields.io/badge/version-1.6.0-0084d1)](#)
 
 <div align="center">
 
-# LETUNOV – портфолио Fullstack-разработчика
+# LETUNOV – персональное портфолио
 
 </div>
 
-**LETUNOV** – персональный сайт-портфолио с адаптивным интерфейсом, интерактивными разделами и подробным представлением проектов, технологий и профессионального опыта.
+**LETUNOV** – персональный сайт-портфолио разработчика с адаптивным интерфейсом, интерактивными разделами и подробным представлением проектов, технологий и профессионального опыта в направлениях Fullstack и 1С Development.
 
 <p align="center">
   <a href="https://letunoff.ru">
@@ -93,5 +93,5 @@
 
 ## Автор
 
-[![Евгений Летунов](https://img.shields.io/badge/%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9B%D0%B5%D1%82%D1%83%D0%BD%D0%BE%D0%B2-Fullstack_Dev-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://letunoff.ru)
+[![Евгений Летунов](https://img.shields.io/badge/Евгений_Летунов-Software_Developer-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://letunoff.ru)
 [![Telegram](https://img.shields.io/badge/@defrazo-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/defrazo)
